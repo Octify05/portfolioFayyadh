@@ -1,0 +1,18 @@
+node_modules/
+.next/
+.vercel/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.taste-skill/
+shots/
+.backup/
+
+# Local AI tooling: taste-skill and anti-slop
+taste-skill.json
+anti-slop.json
+anti-slop/
+.mcp.json
+
+# Design references, some of them other people's work
+references/
