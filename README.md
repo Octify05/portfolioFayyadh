@@ -30,7 +30,7 @@ exists, the site shows a typographic panel in its place.
 | `bahtera-inauguration`, `unilever`, `magnum`, `euforia` | any names | Production reel with lightbox | landscape |
 | `partners` | slug of the name, e.g. `nord-security.svg` | Partner line-up | logo that reads on dark slate |
 
-Experience folders: `pharmasis`, `compsphere`, `compconnect`, `setsail`, `mr-ms-president`,
+Experience folders: `pharmasis`, `compsphere`, `compconnect`, `pufa-compsci`, `pufa-aism`, `setsail`, `mr-ms-president`,
 `bahtera-inauguration`, `euforia`, `unilever`, `magnum`.
 
 `jpg`, `png`, `webp`, `avif` and `svg` all work. Only add logos you are allowed to display.

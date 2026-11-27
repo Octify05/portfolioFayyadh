@@ -22,6 +22,8 @@ export type Experience = {
   folder: string;
   caseSlug?: ProjectSlug;
   related?: { name: string; description: string };
+  /** Several positions in one organization; `role` repeats the primary one. */
+  positions?: { role: string; category: string; primary?: boolean }[];
 };
 
 export type Project = {

@@ -1017,6 +1017,38 @@ html.seen {
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
   }
+  .role {
+    display: block;
+    font-weight: 700;
+  }
+  .roles {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .roles > :not([data-primary]) .role {
+    font-weight: 500;
+  }
+  .roles [data-primary] .role {
+    font-family: var(--font-display);
+    font-size: 1.5em;
+    font-stretch: 75%;
+    font-weight: 900;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+  .role-category {
+    display: block;
+    font-size: 0.8125rem;
+  }
+  .xp-caption .role,
+  .detail-body .role {
+    font-size: 1.125rem;
+  }
+  .xp-caption .roles [data-primary] .role,
+  .detail-body .roles [data-primary] .role {
+    font-size: 2rem;
+  }
   .xp-card-more {
     display: inline-flex;
     align-items: center;
@@ -1037,7 +1069,7 @@ html.seen {
     .xp-stage {
       position: relative;
       display: block;
-      height: 43rem;
+      height: 45rem;
       overflow: hidden;
       border-radius: 8px;
       background: var(--color-slate);
@@ -1074,9 +1106,13 @@ html.seen {
       gap: 2px;
       padding-top: 0.5rem;
     }
+    .xp-card-head {
+      min-height: 3rem;
+      padding-block: 0.35rem;
+    }
     .xp-card {
       width: calc(100% - 3rem);
-      transform: translateX(calc(var(--i, 0) * 0.3rem + 0.5rem)) skewY(-3deg);
+      transform: translateX(calc(var(--i, 0) * 0.24rem + 0.5rem)) skewY(-3deg);
     }
     .xp-card[data-active="true"] {
       position: relative;

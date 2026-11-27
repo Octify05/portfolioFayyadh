@@ -59,6 +59,21 @@ const experienceWords: Words[] = [
     description: "Mengelola kunjungan industri dan kegiatan networking di Indosat Experience Center.",
   },
   {
+    role: "Member of Entrepreneur Division",
+    category: "Pengalaman Organisasi",
+    period: "",
+    summary: "Divisi Entrepreneur, PUFA Computer Science.",
+    description: "Anggota Divisi Entrepreneur di President University Faculty Association of Computer Science.",
+  },
+  {
+    role: "Vice Chairperson I",
+    category: "Pengalaman Kepemimpinan",
+    period: "",
+    summary: "PUFA Artificial Intelligence & Smart Manufacturing, sebelumnya PUFA Computer Science.",
+    description:
+      "Melanjutkan keterlibatan di President University Faculty Association setelah berganti nama dari PUFA Computer Science menjadi PUFA Artificial Intelligence & Smart Manufacturing.",
+  },
+  {
     role: "PIC Tim Media Sosial",
     category: "Magang · Media Sosial",
     period: "Masih magang",

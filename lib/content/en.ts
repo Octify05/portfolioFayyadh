@@ -157,6 +157,36 @@ export const en: Content = {
         caseSlug: "compconnect",
       },
       {
+        organization: "PUFA COMPSCI 2026",
+        role: "Member of Entrepreneur Division",
+        category: "Organizational Experience",
+        period: "",
+        summary: "Entrepreneur Division, PUFA Computer Science.",
+        description:
+          "Member of the Entrepreneur Division within President University Faculty Association of Computer Science.",
+        responsibilities: [],
+        achievements: [],
+        results: [],
+        folder: "pufa-compsci",
+      },
+      {
+        organization: "PUFA AISM 2027",
+        role: "Vice Chairperson I",
+        category: "Leadership Experience",
+        period: "",
+        summary: "PUFA Artificial Intelligence & Smart Manufacturing, renamed from PUFA Computer Science.",
+        description:
+          "Continued involvement in the President University Faculty Association following its rebranding from PUFA Computer Science to PUFA Artificial Intelligence & Smart Manufacturing.",
+        responsibilities: [],
+        achievements: [],
+        results: [],
+        folder: "pufa-aism",
+        positions: [
+          { role: "Head of External Division", category: "Division Leadership" },
+          { role: "Vice Chairperson I", category: "Executive Leadership", primary: true },
+        ],
+      },
+      {
         organization: "Setsail Bizaccel",
         role: "PIC Social Media Team",
         category: "Internship · Social Media",

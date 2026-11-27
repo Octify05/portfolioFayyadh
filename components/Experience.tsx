@@ -89,7 +89,7 @@ export default function Experience({ items, heading, intro, hint, ui, prefix }: 
                   {current.period && ` · ${current.period}`}
                 </p>
                 <p className="xp-name">{current.organization}</p>
-                <p className="text-lg font-bold">{current.role}</p>
+                <Roles item={current} />
                 <p className="max-w-lg">{current.summary}</p>
               </div>
             </div>
@@ -105,7 +105,7 @@ export default function Experience({ items, heading, intro, hint, ui, prefix }: 
                     className="xp-card"
                     data-active={on}
                     aria-haspopup="dialog"
-                    aria-label={`${item.organization}, ${item.role}. ${ui.details}`}
+                    aria-label={`${item.organization}, ${item.positions?.map((position) => position.role).join(", ") ?? item.role}. ${ui.details}`}
                     onClick={() => select(index)}
                     onPointerMove={(event) => preview(event, index)}
                     onFocus={(event) => {
@@ -121,8 +121,8 @@ export default function Experience({ items, heading, intro, hint, ui, prefix }: 
                         <Plate src={item.cover} alt="" word={initials(item.organization)} tone={tone(index)} sizes="(min-width: 1024px) 10rem, 40vw" className="size-full" />
                       </span>
                       <span className="xp-card-text">
-                        <span className="block font-bold">{item.role}</span>
-                        <span className="xp-card-summary">{item.summary}</span>
+                        <Roles item={item} />
+                        {!item.positions && <span className="xp-card-summary">{item.summary}</span>}
                         <span className="xp-card-more">
                           {ui.details}
                           <ArrowUpRight aria-hidden="true" size={16} />
@@ -164,7 +164,7 @@ export default function Experience({ items, heading, intro, hint, ui, prefix }: 
             <h3 id="detail-title" className="detail-title">
               {detail.organization}
             </h3>
-            <p className="text-xl font-bold">{detail.role}</p>
+            <Roles item={detail} categories />
             <p>{detail.description}</p>
 
             {detail.results.length > 0 && (
@@ -199,6 +199,21 @@ export default function Experience({ items, heading, intro, hint, ui, prefix }: 
         </div>
       </dialog>
     </>
+  );
+}
+
+/** One position, or several with the primary one set large. Spans, so it can sit in a button. */
+function Roles({ item, categories = false }: { item: Item; categories?: boolean }) {
+  if (!item.positions) return <span className="role">{item.role}</span>;
+  return (
+    <span className="roles">
+      {item.positions.map((position) => (
+        <span key={position.role} className="block" data-primary={position.primary || undefined}>
+          <span className="role">{position.role}</span>
+          {categories && <span className="role-category">{position.category}</span>}
+        </span>
+      ))}
+    </span>
   );
 }
 
